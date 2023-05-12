@@ -11,22 +11,22 @@ To get the most out of this course, it is recommended that you have a positive a
 1. <a href="https://github.com/Artemis-solomon/Welcome-To-CPP/wiki/Introduction-to-C--">Introduction to C++ </a>
 2. <a href="https://github.com/Artemis-solomon/Welcome-To-CPP/wiki/Hello-World!">Hello World! </a>
 3. <a href="https://github.com/Artemis-solomon/Welcome-To-CPP/wiki/Output">Output </a>
-4. Comments
-5. Variables
-6. Input
-7. Data Types
-8. Operators
-9. Strings
-10. Math
-11. Booleans
-12. Conditions
-13. Switch
-14. While Loop
-15. For Loop
-16. Break/Continue
-17. Arrays
-18. Structures
-19. Pointers
+4. <a href="https://github.com/Artemis-solomon/Welcome-To-CPP/wiki/Comments">Comments </a>
+5. <a href="https://github.com/Artemis-solomon/Welcome-To-CPP/wiki/Variables">Variables </a>
+6. <a href="https://github.com/Artemis-solomon/Welcome-To-CPP/wiki/Input">Input</a>
+7. <a href="https://github.com/Artemis-solomon/Welcome-To-CPP/wiki/Data-Types">Data Types</a>
+8. <a href="https://github.com/Artemis-solomon/Welcome-To-CPP/wiki/Operators">Operators</a>
+9. <a href="https://github.com/Artemis-solomon/Welcome-To-CPP/wiki/Strings">Strings</a>
+10. <a href="https://github.com/Artemis-solomon/Welcome-To-CPP/wiki/Math">Math</a>
+11. <a href="https://github.com/Artemis-solomon/Welcome-To-CPP/wiki/Booleans">Booleans</a>
+12. <a href="https://github.com/Artemis-solomon/Welcome-To-CPP/wiki/Conditions">Conditions </a>
+13. <a href="https://github.com/Artemis-solomon/Welcome-To-CPP/wiki/Switch">Switch</a>
+14. <a href="https://github.com/Artemis-solomon/Welcome-To-CPP/wiki/While-Loop">While Loop</a>
+15. <a href="https://github.com/Artemis-solomon/Welcome-To-CPP/wiki/For-Loop">For Loop</a>
+16. <a href="https://github.com/Artemis-solomon/Welcome-To-CPP/wiki/Output">Break/Continue</a>
+17. <a href="https://github.com/Artemis-solomon/Welcome-To-CPP/wiki/Arrays">Arrays</a>
+18. <a href="https://github.com/Artemis-solomon/Welcome-To-CPP/wiki/Structures">Structures </a>
+19. <a href="https://github.com/Artemis-solomon/Welcome-To-CPP/wiki/Pointers">Pointers </a>
 
 ### Course Materials
 This course will use a combination of tutorials and exercises to help you learn C++. The course materials will be available for download on the Github page.
