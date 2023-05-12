@@ -23,7 +23,7 @@ To get the most out of this course, it is recommended that you have a positive a
 13. <a href="https://github.com/Artemis-solomon/Welcome-To-CPP/wiki/Switch">Switch</a>
 14. <a href="https://github.com/Artemis-solomon/Welcome-To-CPP/wiki/While-Loop">While Loop</a>
 15. <a href="https://github.com/Artemis-solomon/Welcome-To-CPP/wiki/For-Loop">For Loop</a>
-16. <a href="https://github.com/Artemis-solomon/Welcome-To-CPP/wiki/Output">Break/Continue</a>
+16. <a href="https://github.com/Artemis-solomon/Welcome-To-CPP/wiki/Break-Continue">Break/Continue</a>
 17. <a href="https://github.com/Artemis-solomon/Welcome-To-CPP/wiki/Arrays">Arrays</a>
 18. <a href="https://github.com/Artemis-solomon/Welcome-To-CPP/wiki/Structures">Structures </a>
 19. <a href="https://github.com/Artemis-solomon/Welcome-To-CPP/wiki/Pointers">Pointers </a>
