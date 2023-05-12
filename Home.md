@@ -8,7 +8,7 @@ Welcome to C++: the Course! This course is designed to help those who are new to
 To get the most out of this course, it is recommended that you have a positive attitude and willingness to learn. We will be using the C++ language, so any prior experience with C++ would be beneficial but not required.
 
 ### Course Outline
-1. Introduction to C++
+1. <a href="https://github.com/Artemis-solomon/Welcome-To-CPP/wiki/Introduction-to-C--">Introduction to C++ </a>
 2. <a href="https://github.com/Artemis-solomon/Welcome-To-CPP/wiki/Hello-World!">Hello World! </a>
 3. <a herf="https://github.com/Artemis-solomon/Welcome-To-CPP/wiki/Output">Output </a>
 4. Comments
