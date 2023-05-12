@@ -9,7 +9,7 @@ To get the most out of this course, it is recommended that you have a positive a
 
 ### Course Outline
 1. Introduction to C++
-2. Hello World!
+2. <a href="https://github.com/Artemis-solomon/Welcome-To-CPP/wiki/Hello-World!">Hello World! </a>
 3. Output
 4. Comments
 5. Variables
