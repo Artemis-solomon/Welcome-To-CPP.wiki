@@ -1,7 +1,7 @@
 # Welcome To C++ wiki!
 ## Beginner's Tutorials for C++
 
-### <a href="https://github.com/Artemis-solomon/Welcome-To-CPP.wiki.git">Introduction </a>
+### <a href="https://github.com/Artemis-solomon/Welcome-To-CPP/wiki/Introduction-to-C--">Introduction </a>
 Welcome to C++: the Course! This course is designed to help those who are new to C++ learn the fundamentals and get them up and running with the language. It will cover the basics of the language and provide information on how to apply your knowledge in various situations.
 
 ### Prerequisites
