@@ -31,5 +31,7 @@ To get the most out of this course, it is recommended that you have a positive a
 ### Course Materials
 This course will use a combination of tutorials and exercises to help you learn C++. The course materials will be available for download on the Github page. Also Check out the <a href="https://github.com/Artemis-solomon/Welcome-To-CPP/wiki/Resources">Resources</a> for a list of great resources!
 
-## Support
-If you have any questions or need help with the course, please feel free to reach out to us on Github. We are more than happy to help!
+## <a href="https://github.com/Artemis-solomon/Welcome-To-CPP/wiki/contribute">Support </a>
+
+If you have any questions or need help with the course, please feel free to reach out to us on <a href="https://github.com/Artemis-solomon/Welcome-To-CPP/wiki/contact">Contact Us </a>. 
+We are more than happy to help! If you got some value from this course and would like to continue to see great content, you can <a href="https://github.com/Artemis-solomon/Welcome-To-CPP/wiki/contribute">contribute </a> to help keep the lights on and the servers running.
